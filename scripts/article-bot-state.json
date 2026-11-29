@@ -69,11 +69,12 @@
     "lib:wechat:wxh_14_46",
     "lib:gmail:ab_1578287570",
     "lib:apple-id:ab_1578290303",
-    "lib:tg:ab_1578290458"
+    "lib:tg:ab_1578290458",
+    "lib:qq:qq5_17_86"
   ],
-  "articleTypeIndex": 0,
+  "articleTypeIndex": 1,
   "rotations": 0,
-  "lastRun": "2026-11-27T09:31:47.584Z",
-  "lastArticleId": 2070,
+  "lastRun": "2026-11-29T08:26:24.948Z",
+  "lastArticleId": 2071,
   "scheduledTypes": []
 }
