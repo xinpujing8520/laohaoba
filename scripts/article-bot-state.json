@@ -72,11 +72,12 @@
     "lib:tg:ab_1578290458",
     "lib:qq:qq5_17_86",
     "lib:wechat:wxh_10_57",
-    "lib:gmail:ab_1578287574"
+    "lib:gmail:ab_1578287574",
+    "cd:ab_1578295429"
   ],
-  "articleTypeIndex": 3,
+  "articleTypeIndex": 4,
   "rotations": 0,
-  "lastRun": "2026-12-04T01:51:29.951Z",
-  "lastArticleId": 2073,
+  "lastRun": "2026-12-06T08:38:35.692Z",
+  "lastArticleId": 2074,
   "scheduledTypes": []
 }
