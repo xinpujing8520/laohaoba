@@ -73,11 +73,12 @@
     "lib:qq:qq5_17_86",
     "lib:wechat:wxh_10_57",
     "lib:gmail:ab_1578287574",
-    "cd:ab_1578295429"
+    "cd:ab_1578295429",
+    "cd:ab_1578287576"
   ],
-  "articleTypeIndex": 4,
+  "articleTypeIndex": 5,
   "rotations": 0,
-  "lastRun": "2026-12-06T08:38:35.692Z",
-  "lastArticleId": 2074,
+  "lastRun": "2026-12-08T11:44:21.464Z",
+  "lastArticleId": 2075,
   "scheduledTypes": []
 }
