@@ -75,11 +75,12 @@
     "lib:gmail:ab_1578287574",
     "cd:ab_1578295429",
     "cd:ab_1578287576",
-    "cd:ab_1578295445"
+    "cd:ab_1578295445",
+    "lib:Instagram:ab_1578287020"
   ],
-  "articleTypeIndex": 0,
+  "articleTypeIndex": 1,
   "rotations": 0,
-  "lastRun": "2026-12-10T15:09:23.048Z",
-  "lastArticleId": 2076,
+  "lastRun": "2026-12-11T16:11:04.896Z",
+  "lastArticleId": 2077,
   "scheduledTypes": []
 }
