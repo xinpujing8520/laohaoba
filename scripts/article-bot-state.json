@@ -77,11 +77,12 @@
     "cd:ab_1578287576",
     "cd:ab_1578295445",
     "lib:Instagram:ab_1578287020",
-    "lib:fb:ab_1578297418"
+    "lib:fb:ab_1578297418",
+    "cd:ab_1578295540"
   ],
-  "articleTypeIndex": 2,
+  "articleTypeIndex": 3,
   "rotations": 0,
-  "lastRun": "2026-12-15T20:06:23.249Z",
-  "lastArticleId": 2078,
+  "lastRun": "2026-12-16T12:09:31.888Z",
+  "lastArticleId": 2079,
   "scheduledTypes": []
 }
