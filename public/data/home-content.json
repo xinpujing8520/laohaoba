@@ -39,6 +39,14 @@
   ],
   "news": [
     {
+      "id": 2080,
+      "title": "微信账号实用技巧：老手都在用的 5 个细节",
+      "summary": "刚买的加拿大微信老号怎么用才不翻车？老手分享 5 个实用的养号与防封细节，帮你平稳渡过新手期，顺畅搞定跨境沟通与日常业务。",
+      "cover": "/assets/images/social/wechat.png",
+      "date": "2026-12-17",
+      "slug": "微信账号实用技巧-老手都在用的-5-个细节"
+    },
+    {
       "id": 2079,
       "title": "香港HaHa SIM充值常见问题解答：注册登录与风控全攻略",
       "summary": "香港HaHa SIM充值总是卡壳？老号吧为你盘点海外手机卡续费的常见痛点，教你如何搞定注册登录、避开平台风控，以及使用USDT TRC20支付的避坑指南，让你的境外号码稳定保号不失联。",
@@ -109,14 +117,6 @@
       "cover": "/assets/images/covers/2071.jpg",
       "date": "2026-11-29",
       "slug": "qq老号怎么玩才够劲-资深玩家带你解锁新姿势"
-    },
-    {
-      "id": 2070,
-      "title": "Telegram高级版直充：老玩家手把手教你USDT搞定Premium",
-      "summary": "Telegram高级版那些酷炫功能，是不是早就让你心痒痒了？别再为支付方式发愁了！这篇攻略，我来手把手带大家，用USDT TRC20在老号吧轻松搞定3个月Premium直充，告别复杂操作，升级你的TG体验！",
-      "cover": "/assets/images/covers/2070.jpg",
-      "date": "2026-11-27",
-      "slug": "telegram高级版直充-老玩家手把手教你usdt搞定premium"
     }
   ],
   "reviews": [
