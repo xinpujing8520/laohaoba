@@ -79,11 +79,12 @@
     "lib:Instagram:ab_1578287020",
     "lib:fb:ab_1578297418",
     "cd:ab_1578295540",
-    "lib:wechat:wxh_11_35"
+    "lib:wechat:wxh_11_35",
+    "cd:ab_1578287569"
   ],
-  "articleTypeIndex": 4,
+  "articleTypeIndex": 5,
   "rotations": 0,
-  "lastRun": "2026-12-17T06:57:52.918Z",
-  "lastArticleId": 2080,
+  "lastRun": "2026-12-18T06:21:12.285Z",
+  "lastArticleId": 2081,
   "scheduledTypes": []
 }
