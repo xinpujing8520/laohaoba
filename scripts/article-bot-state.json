@@ -80,11 +80,12 @@
     "lib:fb:ab_1578297418",
     "cd:ab_1578295540",
     "lib:wechat:wxh_11_35",
-    "cd:ab_1578287569"
+    "cd:ab_1578287569",
+    "lib:apple-id:ab_1578294131"
   ],
-  "articleTypeIndex": 5,
+  "articleTypeIndex": 0,
   "rotations": 0,
-  "lastRun": "2026-12-18T06:21:12.285Z",
-  "lastArticleId": 2081,
+  "lastRun": "2026-12-20T05:57:48.958Z",
+  "lastArticleId": 2082,
   "scheduledTypes": []
 }
